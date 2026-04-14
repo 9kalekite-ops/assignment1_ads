@@ -8,6 +8,7 @@ public class DecimalBinary {
         }
         return dec2bin(n / 2) + (n % 2);
     }
+
     public static void main(String[] args) {
         int num1 = 6;
         int num2 = 13;

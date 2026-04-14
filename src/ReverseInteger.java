@@ -10,8 +10,9 @@ public class ReverseInteger {
             printReversal(n / 10);
         }
     }
+
     public static void main(String[] args) {
-        int[] testValues = {5,98765, -456};
+        int[] testValues = {5, 98765, -456};
         System.out.println("Testing printReversal(n):");
         for (int k = 0; k < testValues.length; k++) {
             int n = testValues[k];

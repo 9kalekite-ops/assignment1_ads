@@ -4,6 +4,7 @@ public class DigitSum {
         if (n / 10 == 0) return n;
         return n % 10 + sum(n / 10);
     }
+
     public static void main(String[] args) {
         int[] testValues = {0, 5, 123, 9999, 12345, -456, 1000};
         System.out.println("Testing sum(n):");

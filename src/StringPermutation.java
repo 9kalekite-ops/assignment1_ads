@@ -2,6 +2,7 @@ public class StringPermutation {
     public static void printPermutations(String s) {
         permute("", s);
     }
+
     private static void permute(String prefix, String remaining) {
         if (remaining.length() == 0) {
             System.out.println(prefix);
@@ -15,6 +16,7 @@ public class StringPermutation {
             permute(newPrefix, newRemaining);
         }
     }
+
     public static void main(String[] args) {
         String test = "xyz";
         printPermutations(test);

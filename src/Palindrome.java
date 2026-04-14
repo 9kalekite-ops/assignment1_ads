@@ -8,6 +8,7 @@ public class Palindrome {
         }
         return isPalindrome(s.substring(1, s.length() - 1));
     }
+
     public static void main(String[] args) {
         String test1 = "madam";
         String test2 = "hello";
